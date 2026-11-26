@@ -3,10 +3,17 @@
 // Write your code BELOW each TODO. Replace every ___ with real code.
 public class Shop {
     // TODO 1: fields - String name; Product[] items; int count
-   
+   String name;
+   Product[] items;
+   int count;
+
 
     // TODO 2: Constructor  this.name = name, items = new Product[5], count = 0
-    
+    Shop(String name){
+        items = new Product[5];
+        count =0;
+        this.name = name;
+    }
 
     // TODO 3: boolean addProduct(Product p)  put p at items[count], count++, return true
     //                                        return false when the shop is full
